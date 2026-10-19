@@ -29,6 +29,8 @@ A responsive front-end shopping website with a fresh, editorial marketplace desi
 ├── signup.html         # Account signup form (front-end demo)
 ├── cart.html           # Persistent shopping cart
 ├── checkout.html       # Delivery and payment selection
+├── data/
+│   └── products.json  # Product catalog loaded by the storefront
 ├── css/
 │   ├── style.css       # Main visual styles and responsive breakpoints
 │   ├── responsive.css  # Compatibility stylesheet
@@ -47,9 +49,15 @@ A responsive front-end shopping website with a fresh, editorial marketplace desi
 ## Run Locally
 
 1. Clone or download this project.
-2. Open `index.html` in a web browser.
+2. Start a local web server from the project folder:
 
-No build step or package installation is required.
+   ```bash
+   python -m http.server 8000
+   ```
+
+3. Open `http://localhost:8000` in a web browser.
+
+The storefront fetches `data/products.json`, so it must be served over HTTP rather than opened directly as a `file://` URL. No build step or package installation is required.
 
 ## Notes
 
@@ -60,7 +68,6 @@ No build step or package installation is required.
 
 ## Future Improvements
 
-- Add product data from a JSON file or API
 - Add authentication and payment-provider integration
 
 ## License

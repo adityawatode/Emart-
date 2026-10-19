@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', async () => {
     const interactionStyles = document.createElement('style');
     interactionStyles.textContent = `
         [hidden] { display: none !important; }
@@ -29,10 +29,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const searchButton = document.querySelector('.search-bar button');
     const navChips = [...document.querySelectorAll('.nav-chip')];
     const categoryCards = [...document.querySelectorAll('.category-card')];
-    const productCards = [...document.querySelectorAll('.product-card')];
     const cartButton = document.querySelector('.cart-btn');
     const moreButton = document.querySelectorAll('.text-btn')[1];
+    const dealGrid = document.querySelector('#deal-products');
+    const recommendedGrid = document.querySelector('#recommended-products');
     let cart = [];
+    let catalogLoaded = false;
 
     const getProduct = (card) => ({
         name: card.querySelector('h3').textContent.trim(),
@@ -43,6 +45,53 @@ document.addEventListener('DOMContentLoaded', () => {
         image: card.querySelector('img').src,
         imageAlt: card.querySelector('img').alt,
     });
+
+    const createProductCard = (product) => {
+        const card = document.createElement('article');
+        card.className = 'product-card';
+
+        if (product.section === 'deals') {
+            const offer = document.createElement('span');
+            offer.className = 'offer-pill';
+            offer.textContent = product.discount;
+            card.append(offer);
+        }
+
+        const image = document.createElement('img');
+        image.src = product.image;
+        image.alt = product.imageAlt;
+        image.loading = 'lazy';
+
+        const content = document.createElement('div');
+        content.className = 'card-content';
+
+        const category = document.createElement('p');
+        category.className = 'card-category';
+        category.textContent = product.category;
+
+        const name = document.createElement('h3');
+        name.textContent = product.name;
+
+        const priceRow = document.createElement('div');
+        priceRow.className = 'price-row';
+
+        const price = document.createElement('span');
+        price.className = 'price';
+        price.textContent = product.price;
+
+        const discount = document.createElement('span');
+        discount.className = 'discount';
+        discount.textContent = product.discount;
+
+        const meta = document.createElement('p');
+        meta.className = 'card-meta';
+        meta.textContent = product.meta;
+
+        priceRow.append(price, discount);
+        content.append(category, name, priceRow, meta);
+        card.append(image, content);
+        return card;
+    };
 
     const showToast = (message) => {
         let toast = document.querySelector('.site-toast');
@@ -58,6 +107,37 @@ document.addEventListener('DOMContentLoaded', () => {
         window.clearTimeout(showToast.timer);
         showToast.timer = window.setTimeout(() => toast.classList.remove('is-visible'), 2600);
     };
+
+    try {
+        const response = await fetch('data/products.json');
+        if (!response.ok) throw new Error(`Product catalog request failed: ${response.status}`);
+
+        const products = await response.json();
+        const requiredFields = ['name', 'category', 'price', 'discount', 'meta', 'image', 'imageAlt'];
+        if (!Array.isArray(products) || products.some((product) =>
+            !product || requiredFields.some((field) => typeof product[field] !== 'string')
+            || !['deals', 'recommended'].includes(product.section)
+        )) {
+            throw new Error('Product catalog has an invalid format.');
+        }
+
+        products.forEach((product) => {
+            const grid = product.section === 'deals' ? dealGrid : recommendedGrid;
+            grid.append(createProductCard(product));
+        });
+        catalogLoaded = true;
+    } catch (error) {
+        console.error('Unable to load the product catalog.', error);
+        [dealGrid, recommendedGrid].forEach((grid) => {
+            const errorMessage = document.createElement('p');
+            errorMessage.className = 'search-empty-state';
+            errorMessage.setAttribute('role', 'alert');
+            errorMessage.textContent = 'Products could not be loaded. Run this site from a local web server, then refresh.';
+            grid.before(errorMessage);
+        });
+    }
+
+    const productCards = [...document.querySelectorAll('.product-card')];
 
     try {
         cart = window.emartCart.getItems();
@@ -81,7 +161,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         const emptyState = document.querySelector('.search-empty-state');
-        if (emptyState) emptyState.hidden = visible !== 0;
+        if (emptyState && catalogLoaded) emptyState.hidden = visible !== 0;
         return visible;
     };
 

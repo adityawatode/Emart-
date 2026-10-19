@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Samsung Galaxy M31s",
+    "category": "Mobiles",
+    "price": "₹17,999",
+    "discount": "20% off",
+    "meta": "4.4 ★ | 50,000+ ratings",
+    "image": "https://img.global.news.samsung.com/uk/wp-content/uploads/2020/04/SM-M315F_002_combo_Black_3000.png",
+    "imageAlt": "Samsung Galaxy M31s",
+    "section": "deals"
+  },
+  {
+    "name": "Modern L-Shaped Sofa",
+    "category": "Home",
+    "price": "₹24,999",
+    "discount": "35% off",
+    "meta": "Free delivery | 7 days replacement",
+    "image": "https://indiannest.in/cdn/shop/files/IMG-20231018-WA0003.jpg?v=1697653683&width=1445",
+    "imageAlt": "L-Shaped Sofa",
+    "section": "deals"
+  },
+  {
+    "name": "Men's Bomber Jacket",
+    "category": "Fashion",
+    "price": "₹999",
+    "discount": "50% off",
+    "meta": "Trendy winter wear",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQyhcmGY8NNUSLWzbJWbP0138x2uPZn1PUoRMv_sqev-j9oyvPJnYl_sA-KTvhINFrxeNcisDTWIIL7uWHHey0bGBCtJcPXkyG5a1kAw83osMcKor7SZr8Zjap7Kh9kXO1sa5NLfxy_1Q&usqp=CAc",
+    "imageAlt": "Men's Jacket",
+    "section": "deals"
+  },
+  {
+    "name": "Travel Backpack",
+    "category": "Accessories",
+    "price": "₹549",
+    "discount": "45% off",
+    "meta": "Durable, water-resistant carry",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQrCG1dhELsmtBIk88h7CswpYt_8PjbZSFm6Ww7cc63KRaPDAujuNVvbA7durOhoenLJmelDXeG9TAQUxjc8jT-oUQpEr4jJ0Cyoaqzm7ob5XqGwSykjEHVnG7EUdHrKBhgRm8kng&usqp=CAc",
+    "imageAlt": "Backpack",
+    "section": "deals"
+  },
+  {
+    "name": "True Wireless Earbuds",
+    "category": "Audio",
+    "price": "₹1,299",
+    "discount": "35% off",
+    "meta": "Clear sound | Long battery",
+    "image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/headphone/b/b/5/earbuds-techio-original-imahm32tnqyyd4jg.jpeg?q=90",
+    "imageAlt": "Wireless Earbuds",
+    "section": "recommended"
+  },
+  {
+    "name": "Wireless Gaming Controller",
+    "category": "Gaming",
+    "price": "₹1,699",
+    "discount": "40% off",
+    "meta": "Compatible with PC and console",
+    "image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/motion-controller/0/u/z/5-dualsense-wireless-remote-for-ps5-console-disc-digital-edition-original-imahhxfsgseyyqtj.jpeg?q=90",
+    "imageAlt": "Wireless Gaming Controller",
+    "section": "recommended"
+  },
+  {
+    "name": "Air Purifier",
+    "category": "Home Appliances",
+    "price": "₹7,499",
+    "discount": "30% off",
+    "meta": "Fresh air for every room",
+    "image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/air-purifier/c/t/m/-original-imahz9zyzqkq8qwt.jpeg?q=90",
+    "imageAlt": "Air Purifier",
+    "section": "recommended"
+  },
+  {
+    "name": "Premium Men's Shirt",
+    "category": "Fashion",
+    "price": "₹799",
+    "discount": "55% off",
+    "meta": "Comfort fit, stylish look",
+    "image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/shirt/b/t/n/xl-chkesdsa01-dimmy-original-imahmfu3sqrmh3q8.jpeg?q=90",
+    "imageAlt": "Men's Shirt",
+    "section": "recommended"
+  },
+  {
+    "name": "Android 5G Smartphone",
+    "category": "Mobiles",
+    "price": "₹19,999",
+    "discount": "15% off",
+    "meta": "5G mobile phone | 128 GB storage",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Android 5G smartphone",
+    "section": "recommended"
+  },
+  {
+    "name": "Smartphone with 6.7-inch Display",
+    "category": "Mobiles",
+    "price": "₹14,499",
+    "discount": "25% off",
+    "meta": "Android phone | Dual SIM | 5G ready",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Smartphone with a large display",
+    "section": "recommended"
+  },
+  {
+    "name": "Everyday Slim Laptop",
+    "category": "Electronics",
+    "price": "₹42,990",
+    "discount": "18% off",
+    "meta": "Laptop computer | 16 GB RAM | Work and study",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Slim laptop computer",
+    "section": "recommended"
+  },
+  {
+    "name": "43-inch 4K Smart TV",
+    "category": "Electronics",
+    "price": "₹28,499",
+    "discount": "22% off",
+    "meta": "LED television | Streaming and smart TV",
+    "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "4K smart television",
+    "section": "recommended"
+  },
+  {
+    "name": "Fitness Smartwatch",
+    "category": "Electronics",
+    "price": "₹2,499",
+    "discount": "30% off",
+    "meta": "Smart watch | Fitness and activity tracker",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Black smartwatch",
+    "section": "recommended"
+  },
+  {
+    "name": "Wireless Over-Ear Headphones",
+    "category": "Audio",
+    "price": "₹1,899",
+    "discount": "35% off",
+    "meta": "Bluetooth headphones | Deep bass | Audio",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Over-ear wireless headphones",
+    "section": "recommended"
+  },
+  {
+    "name": "Everyday Running Shoes",
+    "category": "Fashion",
+    "price": "₹1,299",
+    "discount": "40% off",
+    "meta": "Men's sports shoes | Lightweight sneakers",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Red running shoe",
+    "section": "recommended"
+  },
+  {
+    "name": "Women's Floral Dress",
+    "category": "Fashion",
+    "price": "₹1,099",
+    "discount": "45% off",
+    "meta": "Women's clothing | Casual summer wear",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Floral women's dress",
+    "section": "recommended"
+  },
+  {
+    "name": "Digital Mirrorless Camera",
+    "category": "Electronics",
+    "price": "₹39,999",
+    "discount": "12% off",
+    "meta": "Photography camera | 4K video",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Digital camera",
+    "section": "recommended"
+  },
+  {
+    "name": "750W Mixer Grinder",
+    "category": "Appliances",
+    "price": "₹2,799",
+    "discount": "20% off",
+    "meta": "Kitchen appliance | Blender and mixer",
+    "image": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Mixer grinder",
+    "section": "recommended"
+  },
+  {
+    "name": "Double-Door Refrigerator",
+    "category": "Appliances",
+    "price": "₹26,990",
+    "discount": "17% off",
+    "meta": "Fridge | Frost-free home appliance",
+    "image": "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Modern refrigerator",
+    "section": "recommended"
+  },
+  {
+    "name": "Daily Skincare Essentials",
+    "category": "Beauty",
+    "price": "₹699",
+    "discount": "30% off",
+    "meta": "Beauty | Face care and skincare kit",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Beauty and skincare products",
+    "section": "recommended"
+  },
+  {
+    "name": "Creative Building Blocks Set",
+    "category": "Toys",
+    "price": "₹899",
+    "discount": "25% off",
+    "meta": "Kids toy | Educational construction set",
+    "image": "https://images.unsplash.com/photo-1599623560574-39d485900c95?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Colorful building blocks toy",
+    "section": "recommended"
+  },
+  {
+    "name": "Bestselling Paperback Novel",
+    "category": "Books",
+    "price": "₹399",
+    "discount": "20% off",
+    "meta": "Books | Fiction | Paperback reading",
+    "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80",
+    "imageAlt": "Paperback book",
+    "section": "recommended"
+  }
+]
