@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products | Ekart</title>
+    <link rel="stylesheet" href="css/utilis.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="announcement-bar">
+        <span>EKART DAILY</span>
+        <p>Thoughtful finds. Better prices. Delivered to your door.</p>
+        <a href="index.html#deals">Back to today's edit <span aria-hidden="true">↗</span></a>
+    </div>
+    <header class="site-header">
+        <div class="topbar">
+            <a class="brand" href="index.html" aria-label="Ekart home">
+                <img src="EKART.png" alt="Ekart" class="brand-logo">
+                <span class="brand-tagline">YOUR EVERYDAY MARKETPLACE</span>
+            </a>
+            <form class="search-bar" id="catalog-search">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <input id="product-search" type="search" aria-label="Search products" placeholder="Search products, categories and more">
+                <button type="submit">Search</button>
+            </form>
+            <div class="top-actions">
+                <a class="text-btn" href="login.html">Login</a>
+                <a class="cart-btn" href="cart.html" aria-label="Cart"><span aria-hidden="true">🛒</span><span class="cart-label">Cart</span></a>
+            </div>
+        </div>
+        <nav class="main-nav catalog-nav" aria-label="Product categories">
+            <a class="nav-chip active" href="products.html">All Products</a>
+            <a class="nav-chip" href="products.html?category=Mobiles">Mobiles</a>
+            <a class="nav-chip" href="products.html?category=Electronics">Electronics</a>
+            <a class="nav-chip" href="products.html?category=Fashion">Fashion</a>
+            <a class="nav-chip" href="products.html?category=Home">Home</a>
+            <a class="nav-chip" href="products.html?category=Beauty">Beauty</a>
+            <a class="nav-chip" href="products.html?category=Toys">Toys</a>
+            <a class="nav-chip" href="products.html?category=Appliances">Appliances</a>
+        </nav>
+    </header>
+
+    <main class="catalog-main">
+        <section class="catalog-heading">
+            <p class="section-kicker">FIND YOUR NEXT FAVOURITE</p>
+            <h1>All products</h1>
+            <p>Explore the full collection and narrow it down to what you need.</p>
+        </section>
+
+        <section class="catalog-layout" aria-label="Product catalog">
+            <form class="catalog-filters" id="catalog-filters">
+                <div class="catalog-filter-heading">
+                    <h2>Filters</h2>
+                    <button class="filter-reset" id="reset-filters" type="reset">Clear all</button>
+                </div>
+                <label for="category-filter">Category</label>
+                <select id="category-filter" name="category">
+                    <option value="">All categories</option>
+                </select>
+
+                <fieldset class="price-range">
+                    <legend>Price range (₹)</legend>
+                    <div class="price-inputs">
+                        <label for="min-price">Minimum
+                            <input id="min-price" name="minPrice" type="number" min="0" inputmode="numeric" placeholder="0">
+                        </label>
+                        <label for="max-price">Maximum
+                            <input id="max-price" name="maxPrice" type="number" min="0" inputmode="numeric" placeholder="No limit">
+                        </label>
+                    </div>
+                </fieldset>
+
+                <label for="rating-filter">Minimum rating</label>
+                <select id="rating-filter" name="rating">
+                    <option value="">Any rating</option>
+                    <option value="4">4★ and above</option>
+                    <option value="3">3★ and above</option>
+                </select>
+                <p class="filter-note">Only items with a listed rating are included when this filter is selected.</p>
+            </form>
+
+            <div class="catalog-results">
+                <div class="catalog-toolbar">
+                    <p id="result-count" aria-live="polite">Loading products…</p>
+                    <label class="sort-control" for="sort-products">Sort by
+                        <select id="sort-products" name="sort">
+                            <option value="featured">Featured</option>
+                            <option value="price-low">Price: Low to high</option>
+                            <option value="price-high">Price: High to low</option>
+                            <option value="popularity">Popularity: Most rated</option>
+                            <option value="rating">Rating: High to low</option>
+                            <option value="discount">Discount: High to low</option>
+                            <option value="name">Name: A to Z</option>
+                        </select>
+                    </label>
+                </div>
+                <p class="catalog-error" id="catalog-error" role="alert" hidden></p>
+                <div class="grid-cards catalog-grid" id="catalog-products" aria-live="polite"></div>
+                <p class="catalog-empty search-empty-state" id="catalog-empty" hidden>No products match those filters. Try changing or clearing your filters.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div><h3>ABOUT</h3><a href="#">Contact Us</a><a href="#">About Us</a><a href="#">Careers</a></div>
+            <div><h3>HELP</h3><a href="#">Payments</a><a href="#">Shipping</a><a href="#">Cancellation & Returns</a></div>
+            <div><h3>POLICY</h3><a href="#">Return Policy</a><a href="#">Terms Of Use</a><a href="#">Security</a></div>
+            <div class="footer-address"><h3>Registered Office Address</h3><p>Flipkart Clone Internet Private Limited,<br>Building 1, Bengaluru, India</p></div>
+        </div>
+        <div class="footer-bottom"><span>© 2026 Flipkart Clone</span><span>Safe and Secure Payments</span></div>
+    </footer>
+    <script src="js/cart-storage.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

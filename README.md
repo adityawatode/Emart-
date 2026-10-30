@@ -8,6 +8,7 @@ A responsive front-end shopping website with a fresh, editorial marketplace desi
 - Warm neutral palette, rounded surfaces, and a forest-green accent system
 - Responsive layout for desktop, tablet, and mobile screens
 - Live product search and category filtering
+- Full catalog page with category, price, and rating filters plus price, popularity, rating, discount, and name sorting
 - Product detail pop-up with **Add to Cart** action
 - Persistent cart with quantity controls, item removal, and an order summary
 - Checkout page with delivery details, payment selection, and a demo-only order confirmation
@@ -37,6 +38,7 @@ A responsive front-end shopping website with a fresh, editorial marketplace desi
 │   └── utilis.css      # Small utility classes
 ├── js/
 │   ├── index.js        # Search, product dialogs, and storefront interactions
+│   ├── products.js     # Catalog filters, sorting, and add-to-cart actions
 │   ├── login.js        # Login form validation
 │   ├── cart.js         # Cart page rendering and controls
 │   ├── checkout.js     # Checkout validation and demo confirmation
