@@ -1,4 +1,4 @@
-# Flipkart Clone
+# Emart - An Ecommerce platform
 
 A responsive front-end shopping website with a fresh, editorial marketplace design. The project demonstrates product discovery, search, category filtering, product-detail dialogs, and a simple in-browser cart.
 
