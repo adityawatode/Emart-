@@ -9,12 +9,14 @@ document.addEventListener('DOMContentLoaded', async () => {
     const sortSelect = document.querySelector('#sort-products');
     const productsGrid = document.querySelector('#catalog-products');
     const resultCount = document.querySelector('#result-count');
+    const loadingState = document.querySelector('#catalog-loading');
     const emptyState = document.querySelector('#catalog-empty');
     const errorMessage = document.querySelector('#catalog-error');
     const cartButton = document.querySelector('.cart-btn');
     const queryParams = new URLSearchParams(window.location.search);
     let products = [];
     let cart = [];
+    let wishlist = [];
 
     const parsePrice = (price) => {
         const amount = Number(String(price).replace(/[^\d.]/g, ''));
@@ -99,6 +101,35 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         const name = document.createElement('h3');
         name.textContent = product.name;
+        const detailsLink = document.createElement('a');
+        detailsLink.className = 'product-title-link';
+        detailsLink.href = `product-details.html?${new URLSearchParams({ name: product.name })}`;
+        detailsLink.append(name);
+
+        const wishlistButton = document.createElement('button');
+        wishlistButton.className = 'wishlist-button';
+        wishlistButton.type = 'button';
+        const isSaved = wishlist.some((item) => item.name === product.name);
+        wishlistButton.textContent = isSaved ? '♥' : '♡';
+        wishlistButton.setAttribute('aria-label', `${isSaved ? 'Remove' : 'Add'} ${product.name} ${isSaved ? 'from' : 'to'} wishlist`);
+        wishlistButton.setAttribute('aria-pressed', String(isSaved));
+        wishlistButton.addEventListener('click', () => {
+            const wasSaved = wishlist.some((item) => item.name === product.name);
+            const nextWishlist = wasSaved
+                ? wishlist.filter((item) => item.name !== product.name)
+                : [...wishlist, product];
+            try {
+                window.emartWishlist.saveItems(nextWishlist);
+                wishlist = nextWishlist;
+                wishlistButton.textContent = wasSaved ? '♡' : '♥';
+                wishlistButton.setAttribute('aria-label', `${wasSaved ? 'Add' : 'Remove'} ${product.name} ${wasSaved ? 'to' : 'from'} wishlist`);
+                wishlistButton.setAttribute('aria-pressed', String(!wasSaved));
+                showToast(wasSaved ? `${product.name} removed from wishlist` : `${product.name} added to wishlist`);
+            } catch (error) {
+                console.error('Unable to save the wishlist.', error);
+                showToast('Your wishlist could not be saved. Please check your browser storage settings.');
+            }
+        });
 
         const priceRow = document.createElement('div');
         priceRow.className = 'price-row';
@@ -123,8 +154,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         addButton.addEventListener('click', () => addToCart(product));
 
         priceRow.append(price, discount);
-        content.append(category, name, priceRow, meta, addButton);
-        card.append(offer, image, content);
+        content.append(category, detailsLink, priceRow, meta, addButton);
+        card.append(offer, image, content, wishlistButton);
         return card;
     };
 
@@ -213,6 +244,12 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
 
         products = catalog;
+        try {
+            wishlist = window.emartWishlist.getItems();
+        } catch (error) {
+            console.error('Unable to load the saved wishlist.', error);
+            showToast('Your saved wishlist could not be loaded. Please check your browser storage settings.');
+        }
         setCategories();
         if (queryParams.has('category')) categoryFilter.value = queryParams.get('category');
         if (queryParams.has('q')) searchInput.value = queryParams.get('q');
@@ -224,9 +261,16 @@ document.addEventListener('DOMContentLoaded', async () => {
             showToast('Your saved cart could not be loaded. Please check your browser storage settings.');
         }
         updateCartCount();
+        loadingState.hidden = true;
+        resultCount.hidden = false;
+        productsGrid.setAttribute('aria-busy', 'false');
         renderProducts();
     } catch (error) {
         console.error('Unable to load the product catalog.', error);
+        loadingState.hidden = true;
+        resultCount.hidden = false;
+        productsGrid.replaceChildren();
+        productsGrid.setAttribute('aria-busy', 'false');
         errorMessage.textContent = 'Products could not be loaded. Run this site from a local web server, then refresh.';
         errorMessage.hidden = false;
         resultCount.textContent = 'Catalog unavailable';

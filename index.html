@@ -31,6 +31,7 @@
             <div class="top-actions">
                 <a class="text-btn" href="login.html">Login</a>
                 <button class="text-btn">More <span aria-hidden="true">⌄</span></button>
+                <a class="text-btn wishlist-link" href="wishlist.html" aria-label="Wishlist">♡ <span class="wishlist-label">Wishlist</span></a>
                 <a class="cart-btn" href="cart.html" aria-label="Cart"><span aria-hidden="true">🛒</span><span class="cart-label">Cart</span></a>
             </div>
         </div>
@@ -49,12 +50,12 @@
 
     <main>
         <section id="categories" class="category-strip" aria-label="Shop by category">
-            <div class="category-card"><img src="https://img.icons8.com/fluency/96/000000/iphone.png" alt=""><span>Mobiles</span></div>
-            <div class="category-card"><img src="https://img.icons8.com/fluency/96/000000/laptop.png" alt=""><span>Electronics</span></div>
-            <div class="category-card"><img src="https://img.icons8.com/?size=100&id=U1DbmZzsp9bC&format=png&color=000000" alt=""><span>Fashion</span></div>
-            <div class="category-card"><img src="https://img.icons8.com/fluency/96/000000/sofa.png" alt=""><span>Home & Furniture</span></div>
-            <div class="category-card"><img src="https://img.icons8.com/?size=100&id=2jgT7KxoKB2h&format=png&color=000000" alt=""><span>Appliances</span></div>
-            <div class="category-card"><img src="https://img.icons8.com/fluency/96/000000/airplane-mode-on.png" alt=""><span>Travel</span></div>
+            <a class="category-card" href="products.html?category=Mobiles"><img src="https://img.icons8.com/fluency/96/000000/iphone.png" alt=""><span>Mobiles</span></a>
+            <a class="category-card" href="products.html?category=Electronics"><img src="https://img.icons8.com/fluency/96/000000/laptop.png" alt=""><span>Electronics</span></a>
+            <a class="category-card" href="products.html?category=Fashion"><img src="https://img.icons8.com/?size=100&id=U1DbmZzsp9bC&format=png&color=000000" alt=""><span>Fashion</span></a>
+            <a class="category-card" href="products.html?category=Home"><img src="https://img.icons8.com/fluency/96/000000/sofa.png" alt=""><span>Home & Furniture</span></a>
+            <a class="category-card" href="products.html?category=Appliances"><img src="https://img.icons8.com/?size=100&id=2jgT7KxoKB2h&format=png&color=000000" alt=""><span>Appliances</span></a>
+            <a class="category-card" href="products.html?category=Travel"><img src="https://img.icons8.com/fluency/96/000000/airplane-mode-on.png" alt=""><span>Travel</span></a>
         </section>
 
         <section class="hero-section" aria-label="Seasonal offers">
@@ -81,7 +82,16 @@
                 <div><p class="section-kicker">TODAY'S PICKS</p><h2>Best Deals on Top Products</h2><p>Grab them before they are gone.</p></div>
                 <a href="products.html" class="link-secondary">View All <span>›</span></a>
             </div>
-            <div id="deal-products" class="grid-cards" aria-live="polite"></div>
+            <div id="deal-loading" class="product-loading-state" role="status">
+                <p><span class="loading-spinner" aria-hidden="true"></span>Loading today's picks…</p>
+                <div class="product-skeleton-grid" aria-hidden="true">
+                    <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                    <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                    <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                    <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                </div>
+            </div>
+            <div id="deal-products" class="grid-cards" aria-live="polite" aria-busy="true"></div>
         </section>
 
         <section class="feature-banner">
@@ -91,7 +101,16 @@
 
         <section class="product-section">
             <div class="section-header"><div><p class="section-kicker">PICKED FOR YOU</p><h2>Recommended for You</h2><p>Explore curated picks from top brands.</p></div><a href="products.html" class="link-secondary">View All <span>›</span></a></div>
-            <div id="recommended-products" class="grid-cards" aria-live="polite"></div>
+            <div id="recommended-loading" class="product-loading-state" role="status">
+                <p><span class="loading-spinner" aria-hidden="true"></span>Loading recommendations…</p>
+                <div class="product-skeleton-grid" aria-hidden="true">
+                    <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                    <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                    <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                    <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                </div>
+            </div>
+            <div id="recommended-products" class="grid-cards" aria-live="polite" aria-busy="true"></div>
         </section>
     </main>
 

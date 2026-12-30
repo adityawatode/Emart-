@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f5f0">
+    <title>Product details | Ekart</title>
+    <link rel="stylesheet" href="css/utilis.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="announcement-bar">
+        <span>EKART DAILY</span>
+        <p>Thoughtful finds. Better prices. Delivered to your door.</p>
+        <a href="products.html">Browse all products <span aria-hidden="true">↗</span></a>
+    </div>
+    <header class="site-header">
+        <div class="topbar">
+            <a class="brand" href="index.html" aria-label="Ekart home">
+                <img src="EKART.png" alt="Ekart" class="brand-logo">
+                <span class="brand-tagline">YOUR EVERYDAY MARKETPLACE</span>
+            </a>
+            <div class="top-actions">
+                <a class="text-btn" href="wishlist.html">♡ <span class="wishlist-label">Wishlist</span></a>
+                <a class="cart-btn" href="cart.html" aria-label="Cart"><span aria-hidden="true">🛒</span><span class="cart-label">Cart</span></a>
+            </div>
+        </div>
+    </header>
+    <main id="product-details-main" class="product-details-main" aria-busy="true">
+        <nav class="cart-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span aria-hidden="true">/</span>
+            <a id="product-category-link" href="products.html">Products</a><span aria-hidden="true">/</span>
+            <span id="product-breadcrumb-name" aria-current="page">Product details</span>
+        </nav>
+        <p id="product-details-error" class="catalog-error" role="alert" hidden></p>
+        <section id="product-details-loading" class="product-details-loading" role="status">
+            <p><span class="loading-spinner" aria-hidden="true"></span>Loading product details…</p>
+            <div class="product-details-skeleton" aria-hidden="true">
+                <span class="skeleton-block skeleton-detail-image"></span>
+                <div class="product-details-skeleton-copy">
+                    <span class="skeleton-block skeleton-line short"></span>
+                    <span class="skeleton-block skeleton-title"></span>
+                    <span class="skeleton-block skeleton-line"></span>
+                    <span class="skeleton-block skeleton-line short"></span>
+                    <span class="skeleton-block skeleton-action"></span>
+                </div>
+            </div>
+        </section>
+        <section id="product-details-content" class="product-details-panel" aria-live="polite" hidden>
+            <div class="product-details-image-wrap">
+                <img id="product-details-image" class="product-details-image" alt="">
+            </div>
+            <div class="product-details-copy">
+                <p id="product-details-category" class="section-kicker"></p>
+                <h1 id="product-details-name"></h1>
+                <p id="product-details-meta" class="product-details-meta"></p>
+                <div class="product-details-price-row">
+                    <strong id="product-details-price"></strong>
+                    <span id="product-details-discount" class="discount"></span>
+                </div>
+                <p class="product-details-description">A thoughtful pick for everyday use. Enjoy secure payments, dependable delivery updates, and easy returns at checkout.</p>
+                <div class="product-details-benefits">
+                    <p><span aria-hidden="true">✓</span> Free delivery on this order</p>
+                    <p><span aria-hidden="true">✓</span> Secure payment at checkout</p>
+                    <p><span aria-hidden="true">✓</span> Easy returns and support</p>
+                </div>
+                <div class="product-details-actions">
+                    <button id="details-add-to-cart" class="btn btn-primary" type="button">Add to cart</button>
+                    <button id="details-wishlist" class="btn btn-outline wishlist-detail-button" type="button">♡ Add to wishlist</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer"><div class="footer-bottom"><span>© 2026 Ekart</span><span>Made for the things you love.</span></div></footer>
+    <script src="js/cart-storage.js"></script>
+    <script src="js/product-details.js"></script>
+</body>
+</html>

@@ -30,6 +30,7 @@
             </form>
             <div class="top-actions">
                 <a class="text-btn" href="login.html">Login</a>
+                <a class="text-btn wishlist-link" href="wishlist.html" aria-label="Wishlist">♡ <span class="wishlist-label">Wishlist</span></a>
                 <a class="cart-btn" href="cart.html" aria-label="Cart"><span aria-hidden="true">🛒</span><span class="cart-label">Cart</span></a>
             </div>
         </div>
@@ -86,7 +87,7 @@
 
             <div class="catalog-results">
                 <div class="catalog-toolbar">
-                    <p id="result-count" aria-live="polite">Loading products…</p>
+                    <p id="result-count" aria-live="polite" hidden></p>
                     <label class="sort-control" for="sort-products">Sort by
                         <select id="sort-products" name="sort">
                             <option value="featured">Featured</option>
@@ -99,8 +100,17 @@
                         </select>
                     </label>
                 </div>
+                <div id="catalog-loading" class="catalog-loading-state" role="status">
+                    <span class="loading-spinner" aria-hidden="true"></span>
+                    <span>Loading products…</span>
+                    <div class="product-skeleton-grid" aria-hidden="true">
+                        <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                        <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                        <div class="product-skeleton-card"><span class="skeleton-block skeleton-image"></span><span class="skeleton-block skeleton-line"></span><span class="skeleton-block skeleton-line short"></span></div>
+                    </div>
+                </div>
                 <p class="catalog-error" id="catalog-error" role="alert" hidden></p>
-                <div class="grid-cards catalog-grid" id="catalog-products" aria-live="polite"></div>
+                <div class="grid-cards catalog-grid" id="catalog-products" aria-live="polite" aria-busy="true"></div>
                 <p class="catalog-empty search-empty-state" id="catalog-empty" hidden>No products match those filters. Try changing or clearing your filters.</p>
             </div>
         </section>
