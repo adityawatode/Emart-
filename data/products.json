@@ -1,222 +1,1222 @@
 [
-  {
-    "name": "Samsung Galaxy M31s",
-    "category": "Mobiles",
-    "price": "₹17,999",
-    "discount": "20% off",
-    "meta": "4.4 ★ | 50,000+ ratings",
-    "image": "https://img.global.news.samsung.com/uk/wp-content/uploads/2020/04/SM-M315F_002_combo_Black_3000.png",
-    "imageAlt": "Samsung Galaxy M31s",
-    "section": "deals"
-  },
-  {
-    "name": "Modern L-Shaped Sofa",
-    "category": "Home",
-    "price": "₹24,999",
-    "discount": "35% off",
-    "meta": "Free delivery | 7 days replacement",
-    "image": "https://indiannest.in/cdn/shop/files/IMG-20231018-WA0003.jpg?v=1697653683&width=1445",
-    "imageAlt": "L-Shaped Sofa",
-    "section": "deals"
-  },
-  {
-    "name": "Men's Bomber Jacket",
-    "category": "Fashion",
-    "price": "₹999",
-    "discount": "50% off",
-    "meta": "Trendy winter wear",
-    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQyhcmGY8NNUSLWzbJWbP0138x2uPZn1PUoRMv_sqev-j9oyvPJnYl_sA-KTvhINFrxeNcisDTWIIL7uWHHey0bGBCtJcPXkyG5a1kAw83osMcKor7SZr8Zjap7Kh9kXO1sa5NLfxy_1Q&usqp=CAc",
-    "imageAlt": "Men's Jacket",
-    "section": "deals"
-  },
-  {
-    "name": "Travel Backpack",
-    "category": "Travel",
-    "price": "₹549",
-    "discount": "45% off",
-    "meta": "Durable, water-resistant carry",
-    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQrCG1dhELsmtBIk88h7CswpYt_8PjbZSFm6Ww7cc63KRaPDAujuNVvbA7durOhoenLJmelDXeG9TAQUxjc8jT-oUQpEr4jJ0Cyoaqzm7ob5XqGwSykjEHVnG7EUdHrKBhgRm8kng&usqp=CAc",
-    "imageAlt": "Backpack",
-    "section": "deals"
-  },
-  {
-    "name": "True Wireless Earbuds",
-    "category": "Audio",
-    "price": "₹1,299",
-    "discount": "35% off",
-    "meta": "Clear sound | Long battery",
-    "image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/headphone/b/b/5/earbuds-techio-original-imahm32tnqyyd4jg.jpeg?q=90",
-    "imageAlt": "Wireless Earbuds",
-    "section": "recommended"
-  },
-  {
-    "name": "Wireless Gaming Controller",
-    "category": "Gaming",
-    "price": "₹1,699",
-    "discount": "40% off",
-    "meta": "Compatible with PC and console",
-    "image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/motion-controller/0/u/z/5-dualsense-wireless-remote-for-ps5-console-disc-digital-edition-original-imahhxfsgseyyqtj.jpeg?q=90",
-    "imageAlt": "Wireless Gaming Controller",
-    "section": "recommended"
-  },
-  {
-    "name": "Air Purifier",
-    "category": "Home Appliances",
-    "price": "₹7,499",
-    "discount": "30% off",
-    "meta": "Fresh air for every room",
-    "image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/air-purifier/c/t/m/-original-imahz9zyzqkq8qwt.jpeg?q=90",
-    "imageAlt": "Air Purifier",
-    "section": "recommended"
-  },
-  {
-    "name": "Premium Men's Shirt",
-    "category": "Fashion",
-    "price": "₹799",
-    "discount": "55% off",
-    "meta": "Comfort fit, stylish look",
-    "image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/shirt/b/t/n/xl-chkesdsa01-dimmy-original-imahmfu3sqrmh3q8.jpeg?q=90",
-    "imageAlt": "Men's Shirt",
-    "section": "recommended"
-  },
-  {
-    "name": "Android 5G Smartphone",
-    "category": "Mobiles",
-    "price": "₹19,999",
-    "discount": "15% off",
-    "meta": "5G mobile phone | 128 GB storage",
-    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Android 5G smartphone",
-    "section": "recommended"
-  },
-  {
-    "name": "Smartphone with 6.7-inch Display",
-    "category": "Mobiles",
-    "price": "₹14,499",
-    "discount": "25% off",
-    "meta": "Android phone | Dual SIM | 5G ready",
-    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Smartphone with a large display",
-    "section": "recommended"
-  },
-  {
-    "name": "Everyday Slim Laptop",
-    "category": "Electronics",
-    "price": "₹42,990",
-    "discount": "18% off",
-    "meta": "Laptop computer | 16 GB RAM | Work and study",
-    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Slim laptop computer",
-    "section": "recommended"
-  },
-  {
-    "name": "43-inch 4K Smart TV",
-    "category": "Electronics",
-    "price": "₹28,499",
-    "discount": "22% off",
-    "meta": "LED television | Streaming and smart TV",
-    "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "4K smart television",
-    "section": "recommended"
-  },
-  {
-    "name": "Fitness Smartwatch",
-    "category": "Electronics",
-    "price": "₹2,499",
-    "discount": "30% off",
-    "meta": "Smart watch | Fitness and activity tracker",
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Black smartwatch",
-    "section": "recommended"
-  },
-  {
-    "name": "Wireless Over-Ear Headphones",
-    "category": "Audio",
-    "price": "₹1,899",
-    "discount": "35% off",
-    "meta": "Bluetooth headphones | Deep bass | Audio",
-    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Over-ear wireless headphones",
-    "section": "recommended"
-  },
-  {
-    "name": "Everyday Running Shoes",
-    "category": "Fashion",
-    "price": "₹1,299",
-    "discount": "40% off",
-    "meta": "Men's sports shoes | Lightweight sneakers",
-    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Red running shoe",
-    "section": "recommended"
-  },
-  {
-    "name": "Women's Floral Dress",
-    "category": "Fashion",
-    "price": "₹1,099",
-    "discount": "45% off",
-    "meta": "Women's clothing | Casual summer wear",
-    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Floral women's dress",
-    "section": "recommended"
-  },
-  {
-    "name": "Digital Mirrorless Camera",
-    "category": "Electronics",
-    "price": "₹39,999",
-    "discount": "12% off",
-    "meta": "Photography camera | 4K video",
-    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Digital camera",
-    "section": "recommended"
-  },
-  {
-    "name": "750W Mixer Grinder",
-    "category": "Appliances",
-    "price": "₹2,799",
-    "discount": "20% off",
-    "meta": "Kitchen appliance | Blender and mixer",
-    "image": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Mixer grinder",
-    "section": "recommended"
-  },
-  {
-    "name": "Double-Door Refrigerator",
-    "category": "Appliances",
-    "price": "₹26,990",
-    "discount": "17% off",
-    "meta": "Fridge | Frost-free home appliance",
-    "image": "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Modern refrigerator",
-    "section": "recommended"
-  },
-  {
-    "name": "Daily Skincare Essentials",
-    "category": "Beauty",
-    "price": "₹699",
-    "discount": "30% off",
-    "meta": "Beauty | Face care and skincare kit",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Beauty and skincare products",
-    "section": "recommended"
-  },
-  {
-    "name": "Creative Building Blocks Set",
-    "category": "Toys",
-    "price": "₹899",
-    "discount": "25% off",
-    "meta": "Kids toy | Educational construction set",
-    "image": "https://images.unsplash.com/photo-1599623560574-39d485900c95?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Colorful building blocks toy",
-    "section": "recommended"
-  },
-  {
-    "name": "Bestselling Paperback Novel",
-    "category": "Books",
-    "price": "₹399",
-    "discount": "20% off",
-    "meta": "Books | Fiction | Paperback reading",
-    "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80",
-    "imageAlt": "Paperback book",
-    "section": "recommended"
-  }
+	{
+		"name": "Samsung Galaxy M31s",
+		"category": "Mobiles",
+		"price": "₹17,999",
+		"discount": "20% off",
+		"meta": "4.4 ★ | 50,000+ ratings",
+		"image": "https://img.global.news.samsung.com/uk/wp-content/uploads/2020/04/SM-M315F_002_combo_Black_3000.png",
+		"imageAlt": "Samsung Galaxy M31s",
+		"section": "deals"
+	},
+	{
+		"name": "Modern L-Shaped Sofa",
+		"category": "Home",
+		"price": "₹24,999",
+		"discount": "35% off",
+		"meta": "Free delivery | 7 days replacement",
+		"image": "https://indiannest.in/cdn/shop/files/IMG-20231018-WA0003.jpg?v=1697653683&width=1445",
+		"imageAlt": "L-Shaped Sofa",
+		"section": "deals"
+	},
+	{
+		"name": "Men's Bomber Jacket",
+		"category": "Fashion",
+		"price": "₹999",
+		"discount": "50% off",
+		"meta": "Trendy winter wear",
+		"image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQyhcmGY8NNUSLWzbJWbP0138x2uPZn1PUoRMv_sqev-j9oyvPJnYl_sA-KTvhINFrxeNcisDTWIIL7uWHHey0bGBCtJcPXkyG5a1kAw83osMcKor7SZr8Zjap7Kh9kXO1sa5NLfxy_1Q&usqp=CAc",
+		"imageAlt": "Men's Jacket",
+		"section": "deals"
+	},
+	{
+		"name": "Travel Backpack",
+		"category": "Travel",
+		"price": "₹549",
+		"discount": "45% off",
+		"meta": "Durable, water-resistant carry",
+		"image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQrCG1dhELsmtBIk88h7CswpYt_8PjbZSFm6Ww7cc63KRaPDAujuNVvbA7durOhoenLJmelDXeG9TAQUxjc8jT-oUQpEr4jJ0Cyoaqzm7ob5XqGwSykjEHVnG7EUdHrKBhgRm8kng&usqp=CAc",
+		"imageAlt": "Backpack",
+		"section": "deals"
+	},
+	{
+		"name": "True Wireless Earbuds",
+		"category": "Audio",
+		"price": "₹1,299",
+		"discount": "35% off",
+		"meta": "Clear sound | Long battery",
+		"image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/headphone/b/b/5/earbuds-techio-original-imahm32tnqyyd4jg.jpeg?q=90",
+		"imageAlt": "Wireless Earbuds",
+		"section": "recommended"
+	},
+	{
+		"name": "Wireless Gaming Controller",
+		"category": "Gaming",
+		"price": "₹1,699",
+		"discount": "40% off",
+		"meta": "Compatible with PC and console",
+		"image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/motion-controller/0/u/z/5-dualsense-wireless-remote-for-ps5-console-disc-digital-edition-original-imahhxfsgseyyqtj.jpeg?q=90",
+		"imageAlt": "Wireless Gaming Controller",
+		"section": "recommended"
+	},
+	{
+		"name": "Air Purifier",
+		"category": "Home Appliances",
+		"price": "₹7,499",
+		"discount": "30% off",
+		"meta": "Fresh air for every room",
+		"image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/air-purifier/c/t/m/-original-imahz9zyzqkq8qwt.jpeg?q=90",
+		"imageAlt": "Air Purifier",
+		"section": "recommended"
+	},
+	{
+		"name": "Premium Men's Shirt",
+		"category": "Fashion",
+		"price": "₹799",
+		"discount": "55% off",
+		"meta": "Comfort fit, stylish look",
+		"image": "https://rukminim2.flixcart.com/image/1280/1280/xif0q/shirt/b/t/n/xl-chkesdsa01-dimmy-original-imahmfu3sqrmh3q8.jpeg?q=90",
+		"imageAlt": "Men's Shirt",
+		"section": "recommended"
+	},
+	{
+		"name": "Android 5G Smartphone",
+		"category": "Mobiles",
+		"price": "₹19,999",
+		"discount": "15% off",
+		"meta": "5G mobile phone | 128 GB storage",
+		"image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Android 5G smartphone",
+		"section": "recommended"
+	},
+	{
+		"name": "Smartphone with 6.7-inch Display",
+		"category": "Mobiles",
+		"price": "₹14,499",
+		"discount": "25% off",
+		"meta": "Android phone | Dual SIM | 5G ready",
+		"image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Smartphone with a large display",
+		"section": "recommended"
+	},
+	{
+		"name": "Everyday Slim Laptop",
+		"category": "Electronics",
+		"price": "₹42,990",
+		"discount": "18% off",
+		"meta": "Laptop computer | 16 GB RAM | Work and study",
+		"image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Slim laptop computer",
+		"section": "recommended"
+	},
+	{
+		"name": "43-inch 4K Smart TV",
+		"category": "Electronics",
+		"price": "₹28,499",
+		"discount": "22% off",
+		"meta": "LED television | Streaming and smart TV",
+		"image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "4K smart television",
+		"section": "recommended"
+	},
+	{
+		"name": "Fitness Smartwatch",
+		"category": "Electronics",
+		"price": "₹2,499",
+		"discount": "30% off",
+		"meta": "Smart watch | Fitness and activity tracker",
+		"image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Black smartwatch",
+		"section": "recommended"
+	},
+	{
+		"name": "Wireless Over-Ear Headphones",
+		"category": "Audio",
+		"price": "₹1,899",
+		"discount": "35% off",
+		"meta": "Bluetooth headphones | Deep bass | Audio",
+		"image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Over-ear wireless headphones",
+		"section": "recommended"
+	},
+	{
+		"name": "Everyday Running Shoes",
+		"category": "Fashion",
+		"price": "₹1,299",
+		"discount": "40% off",
+		"meta": "Men's sports shoes | Lightweight sneakers",
+		"image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Red running shoe",
+		"section": "recommended"
+	},
+	{
+		"name": "Women's Floral Dress",
+		"category": "Fashion",
+		"price": "₹1,099",
+		"discount": "45% off",
+		"meta": "Women's clothing | Casual summer wear",
+		"image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Floral women's dress",
+		"section": "recommended"
+	},
+	{
+		"name": "Digital Mirrorless Camera",
+		"category": "Electronics",
+		"price": "₹39,999",
+		"discount": "12% off",
+		"meta": "Photography camera | 4K video",
+		"image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Digital camera",
+		"section": "recommended"
+	},
+	{
+		"name": "750W Mixer Grinder",
+		"category": "Appliances",
+		"price": "₹2,799",
+		"discount": "20% off",
+		"meta": "Kitchen appliance | Blender and mixer",
+		"image": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Mixer grinder",
+		"section": "recommended"
+	},
+	{
+		"name": "Double-Door Refrigerator",
+		"category": "Appliances",
+		"price": "₹26,990",
+		"discount": "17% off",
+		"meta": "Fridge | Frost-free home appliance",
+		"image": "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Modern refrigerator",
+		"section": "recommended"
+	},
+	{
+		"name": "Daily Skincare Essentials",
+		"category": "Beauty",
+		"price": "₹699",
+		"discount": "30% off",
+		"meta": "Beauty | Face care and skincare kit",
+		"image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Beauty and skincare products",
+		"section": "recommended"
+	},
+	{
+		"name": "Creative Building Blocks Set",
+		"category": "Toys",
+		"price": "₹899",
+		"discount": "25% off",
+		"meta": "Kids toy | Educational construction set",
+		"image": "https://images.unsplash.com/photo-1599623560574-39d485900c95?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Colorful building blocks toy",
+		"section": "recommended"
+	},
+	{
+		"name": "Bestselling Paperback Novel",
+		"category": "Books",
+		"price": "₹399",
+		"discount": "20% off",
+		"meta": "Books | Fiction | Paperback reading",
+		"image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80",
+		"imageAlt": "Paperback book",
+		"section": "recommended"
+	},
+	{
+		"name": "Android 5G Phone 128GB",
+		"category": "Mobiles",
+		"price": "₹16,999",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Mobiles bestseller",
+		"image": "https://images.unsplash.com/photo-1673718424091-5fb734062c05?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+		"imageAlt": "Android 5G Phone 128GB",
+		"section": "recommended"
+	},
+	{
+		"name": "iPhone 14 Smartphone",
+		"category": "Mobiles",
+		"price": "₹54,999",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Mobiles bestseller",
+		"image": "https://images.unsplash.com/photo-1680687688158-e9165395ff00?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+		"imageAlt": "iPhone 14 Smartphone",
+		"section": "recommended"
+	},
+	{
+		"name": "Samsung Galaxy A55 5G",
+		"category": "Mobiles",
+		"price": "₹36,999",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Mobiles bestseller",
+		"image": "https://m.media-amazon.com/images/I/41mpz+G0STL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+		"imageAlt": "Samsung Galaxy A55 5G",
+		"section": "recommended"
+	},
+	{
+		"name": "OnePlus Nord CE 4",
+		"category": "Mobiles",
+		"price": "₹24,999",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Mobiles bestseller",
+		"image": "https://cdn.beebom.com/mobile/2024/03/OnePlus-Nord-CE-4-5G.png",
+		"imageAlt": "OnePlus Nord CE 4",
+		"section": "recommended"
+	},
+	{
+		"name": "Google Pixel 8a",
+		"category": "Mobiles",
+		"price": "₹52,999",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Mobiles bestseller",
+		"image": "https://m.media-amazon.com/images/I/61UwquQgXjL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+		"imageAlt": "Google Pixel 8a",
+		"section": "recommended"
+	},
+	{
+		"name": "Redmi Note 13 Pro",
+		"category": "Mobiles",
+		"price": "₹23,999",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Mobiles bestseller",
+		"image": "https://m.media-amazon.com/images/I/71VW8LmqqPL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+		"imageAlt": "Redmi Note 13 Pro",
+		"section": "recommended"
+	},
+	{
+		"name": "Realme Narzo 70 Pro",
+		"category": "Mobiles",
+		"price": "₹19,999",
+		"discount": "21% off",
+		"meta": "4.7 ★ | 2,022+ ratings | Mobiles bestseller",
+		"image": "https://i.gadgets360cdn.com/products/large/realme-narzo-70-pro-5g-realme-db-656x800-1710834273.jpg",
+		"imageAlt": "Realme Narzo 70 Pro",
+		"section": "recommended"
+	},
+	{
+		"name": "Motorola Edge 50 Fusion",
+		"category": "Mobiles",
+		"price": "₹28,899",
+		"discount": "28% off",
+		"meta": "4.8 ★ | 2,159+ ratings | Mobiles bestseller",
+		"image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61mIHb7PkhL._AC_UY327_FMwebp_QL65_.jpg",
+		"imageAlt": "Motorola Edge 50 Fusion",
+		"section": "recommended"
+	},
+	{
+		"name": "Vivo V30 5G",
+		"category": "Mobiles",
+		"price": "₹33,999",
+		"discount": "35% off",
+		"meta": "4.1 ★ | 2,296+ ratings | Mobiles bestseller",
+		"image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/21dDJ2DknOL._AC_UY218_.jpg",
+		"imageAlt": "Vivo V30 5G",
+		"section": "recommended"
+	},
+	{
+		"name": "Oppo Reno 11 Pro",
+		"category": "Mobiles",
+		"price": "₹39,999",
+		"discount": "42% off",
+		"meta": "4.2 ★ | 2,433+ ratings | Mobiles bestseller",
+		"image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41Uk4eG2TrL._AC_UY327_FMwebp_QL65_.jpg",
+		"imageAlt": "Oppo Reno 11 Pro",
+		"section": "recommended"
+	},
+	{
+		"name": "Ultrabook Laptop 16GB RAM",
+		"category": "Electronics",
+		"price": "₹59,990",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Electronics bestseller",
+		"image": "https://picsum.photos/seed/ekart-ultrabook-laptop-16gb-ram/800/600",
+		"imageAlt": "Ultrabook Laptop 16GB RAM",
+		"section": "recommended"
+	},
+	{
+		"name": "Gaming Laptop RTX Graphics",
+		"category": "Electronics",
+		"price": "₹89,990",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Electronics bestseller",
+		"image": "https://picsum.photos/seed/ekart-gaming-laptop-rtx-graphics/800/600",
+		"imageAlt": "Gaming Laptop RTX Graphics",
+		"section": "recommended"
+	},
+	{
+		"name": "MacBook Air 13-inch",
+		"category": "Electronics",
+		"price": "₹99,900",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Electronics bestseller",
+		"image": "https://picsum.photos/seed/ekart-macbook-air-13-inch/800/600",
+		"imageAlt": "MacBook Air 13-inch",
+		"section": "recommended"
+	},
+	{
+		"name": "Bluetooth Speaker Portable",
+		"category": "Electronics",
+		"price": "₹2,499",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Electronics bestseller",
+		"image": "https://picsum.photos/seed/ekart-bluetooth-speaker-portable/800/600",
+		"imageAlt": "Bluetooth Speaker Portable",
+		"section": "recommended"
+	},
+	{
+		"name": "Noise Cancelling Headphones",
+		"category": "Electronics",
+		"price": "₹6,999",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Electronics bestseller",
+		"image": "https://picsum.photos/seed/ekart-noise-cancelling-headphones/800/600",
+		"imageAlt": "Noise Cancelling Headphones",
+		"section": "recommended"
+	},
+	{
+		"name": "Mirrorless Camera 24MP",
+		"category": "Electronics",
+		"price": "₹64,999",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Electronics bestseller",
+		"image": "https://picsum.photos/seed/ekart-mirrorless-camera-24mp/800/600",
+		"imageAlt": "Mirrorless Camera 24MP",
+		"section": "recommended"
+	},
+	{
+		"name": "Action Camera 4K",
+		"category": "Electronics",
+		"price": "₹12,999",
+		"discount": "21% off",
+		"meta": "4.7 ★ | 2,022+ ratings | Electronics bestseller",
+		"image": "https://picsum.photos/seed/ekart-action-camera-4k/800/600",
+		"imageAlt": "Action Camera 4K",
+		"section": "recommended"
+	},
+	{
+		"name": "4K Smart TV 55-inch",
+		"category": "Electronics",
+		"price": "₹42,999",
+		"discount": "28% off",
+		"meta": "4.8 ★ | 2,159+ ratings | Electronics bestseller",
+		"image": "https://picsum.photos/seed/ekart-4k-smart-tv-55-inch/800/600",
+		"imageAlt": "4K Smart TV 55-inch",
+		"section": "recommended"
+	},
+	{
+		"name": "Wi-Fi 6 Router",
+		"category": "Electronics",
+		"price": "₹3,499",
+		"discount": "35% off",
+		"meta": "4.1 ★ | 2,296+ ratings | Electronics bestseller",
+		"image": "https://picsum.photos/seed/ekart-wi-fi-6-router/800/600",
+		"imageAlt": "Wi-Fi 6 Router",
+		"section": "recommended"
+	},
+	{
+		"name": "Portable SSD 1TB",
+		"category": "Electronics",
+		"price": "₹6,999",
+		"discount": "42% off",
+		"meta": "4.2 ★ | 2,433+ ratings | Electronics bestseller",
+		"image": "https://picsum.photos/seed/ekart-portable-ssd-1tb/800/600",
+		"imageAlt": "Portable SSD 1TB",
+		"section": "recommended"
+	},
+	{
+		"name": "Men Cotton Casual T-Shirt",
+		"category": "Fashion",
+		"price": "₹599",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-men-cotton-casual-t-shirt/800/600",
+		"imageAlt": "Men Cotton Casual T-Shirt",
+		"section": "recommended"
+	},
+	{
+		"name": "Women High-Rise Jeans",
+		"category": "Fashion",
+		"price": "₹1,299",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-women-high-rise-jeans/800/600",
+		"imageAlt": "Women High-Rise Jeans",
+		"section": "recommended"
+	},
+	{
+		"name": "Men Slim Fit Denim Jeans",
+		"category": "Fashion",
+		"price": "₹1,499",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-men-slim-fit-denim-jeans/800/600",
+		"imageAlt": "Men Slim Fit Denim Jeans",
+		"section": "recommended"
+	},
+	{
+		"name": "Women Running Sneakers",
+		"category": "Fashion",
+		"price": "₹1,899",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-women-running-sneakers/800/600",
+		"imageAlt": "Women Running Sneakers",
+		"section": "recommended"
+	},
+	{
+		"name": "Men Formal Leather Shoes",
+		"category": "Fashion",
+		"price": "₹2,499",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-men-formal-leather-shoes/800/600",
+		"imageAlt": "Men Formal Leather Shoes",
+		"section": "recommended"
+	},
+	{
+		"name": "Women Handbag",
+		"category": "Fashion",
+		"price": "₹1,799",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-women-handbag/800/600",
+		"imageAlt": "Women Handbag",
+		"section": "recommended"
+	},
+	{
+		"name": "Unisex Polarized Sunglasses",
+		"category": "Fashion",
+		"price": "₹899",
+		"discount": "21% off",
+		"meta": "4.7 ★ | 2,022+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-unisex-polarized-sunglasses/800/600",
+		"imageAlt": "Unisex Polarized Sunglasses",
+		"section": "recommended"
+	},
+	{
+		"name": "Men Analog Wrist Watch",
+		"category": "Fashion",
+		"price": "₹1,999",
+		"discount": "28% off",
+		"meta": "4.8 ★ | 2,159+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-men-analog-wrist-watch/800/600",
+		"imageAlt": "Men Analog Wrist Watch",
+		"section": "recommended"
+	},
+	{
+		"name": "Women Winter Cardigan",
+		"category": "Fashion",
+		"price": "₹1,599",
+		"discount": "35% off",
+		"meta": "4.1 ★ | 2,296+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-women-winter-cardigan/800/600",
+		"imageAlt": "Women Winter Cardigan",
+		"section": "recommended"
+	},
+	{
+		"name": "Kids Printed Hoodie",
+		"category": "Fashion",
+		"price": "₹799",
+		"discount": "42% off",
+		"meta": "4.2 ★ | 2,433+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-kids-printed-hoodie/800/600",
+		"imageAlt": "Kids Printed Hoodie",
+		"section": "recommended"
+	},
+	{
+		"name": "Cotton Bedsheet Set",
+		"category": "Fashion",
+		"price": "₹1,299",
+		"discount": "49% off",
+		"meta": "4.3 ★ | 2,570+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-cotton-bedsheet-set/800/600",
+		"imageAlt": "Cotton Bedsheet Set",
+		"section": "recommended"
+	},
+	{
+		"name": "Leather Wallet for Men",
+		"category": "Fashion",
+		"price": "₹699",
+		"discount": "20% off",
+		"meta": "4.4 ★ | 2,707+ ratings | Fashion bestseller",
+		"image": "https://picsum.photos/seed/ekart-leather-wallet-for-men/800/600",
+		"imageAlt": "Leather Wallet for Men",
+		"section": "recommended"
+	},
+	{
+		"name": "Queen Size Memory Foam Mattress",
+		"category": "Home",
+		"price": "₹12,999",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Home bestseller",
+		"image": "https://picsum.photos/seed/ekart-queen-size-memory-foam-mattress/800/600",
+		"imageAlt": "Queen Size Memory Foam Mattress",
+		"section": "recommended"
+	},
+	{
+		"name": "Wooden Study Desk",
+		"category": "Home",
+		"price": "₹7,499",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Home bestseller",
+		"image": "https://picsum.photos/seed/ekart-wooden-study-desk/800/600",
+		"imageAlt": "Wooden Study Desk",
+		"section": "recommended"
+	},
+	{
+		"name": "Ergonomic Office Chair",
+		"category": "Home",
+		"price": "₹8,999",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Home bestseller",
+		"image": "https://picsum.photos/seed/ekart-ergonomic-office-chair/800/600",
+		"imageAlt": "Ergonomic Office Chair",
+		"section": "recommended"
+	},
+	{
+		"name": "Ceramic Dinner Set 24 Pieces",
+		"category": "Home",
+		"price": "₹2,499",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Home bestseller",
+		"image": "https://picsum.photos/seed/ekart-ceramic-dinner-set-24-pieces/800/600",
+		"imageAlt": "Ceramic Dinner Set 24 Pieces",
+		"section": "recommended"
+	},
+	{
+		"name": "Cotton Cushion Cover Set",
+		"category": "Home",
+		"price": "₹499",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Home bestseller",
+		"image": "https://picsum.photos/seed/ekart-cotton-cushion-cover-set/800/600",
+		"imageAlt": "Cotton Cushion Cover Set",
+		"section": "recommended"
+	},
+	{
+		"name": "LED Table Lamp",
+		"category": "Home",
+		"price": "₹999",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Home bestseller",
+		"image": "https://picsum.photos/seed/ekart-led-table-lamp/800/600",
+		"imageAlt": "LED Table Lamp",
+		"section": "recommended"
+	},
+	{
+		"name": "Wall Clock Modern Design",
+		"category": "Home",
+		"price": "₹799",
+		"discount": "21% off",
+		"meta": "4.7 ★ | 2,022+ ratings | Home bestseller",
+		"image": "https://picsum.photos/seed/ekart-wall-clock-modern-design/800/600",
+		"imageAlt": "Wall Clock Modern Design",
+		"section": "recommended"
+	},
+	{
+		"name": "Bookshelf 5 Tier",
+		"category": "Home",
+		"price": "₹3,999",
+		"discount": "28% off",
+		"meta": "4.8 ★ | 2,159+ ratings | Home bestseller",
+		"image": "https://picsum.photos/seed/ekart-bookshelf-5-tier/800/600",
+		"imageAlt": "Bookshelf 5 Tier",
+		"section": "recommended"
+	},
+	{
+		"name": "Blackout Window Curtains",
+		"category": "Home",
+		"price": "₹1,499",
+		"discount": "35% off",
+		"meta": "4.1 ★ | 2,296+ ratings | Home bestseller",
+		"image": "https://picsum.photos/seed/ekart-blackout-window-curtains/800/600",
+		"imageAlt": "Blackout Window Curtains",
+		"section": "recommended"
+	},
+	{
+		"name": "Nonstick Cookware Set",
+		"category": "Home",
+		"price": "₹2,999",
+		"discount": "42% off",
+		"meta": "4.2 ★ | 2,433+ ratings | Home bestseller",
+		"image": "https://picsum.photos/seed/ekart-nonstick-cookware-set/800/600",
+		"imageAlt": "Nonstick Cookware Set",
+		"section": "recommended"
+	},
+	{
+		"name": "Front Load Washing Machine 7kg",
+		"category": "Appliances",
+		"price": "₹32,990",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Appliances bestseller",
+		"image": "https://picsum.photos/seed/ekart-front-load-washing-machine-7kg/800/600",
+		"imageAlt": "Front Load Washing Machine 7kg",
+		"section": "recommended"
+	},
+	{
+		"name": "Double Door Refrigerator  frost free",
+		"category": "Appliances",
+		"price": "₹28,990",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Appliances bestseller",
+		"image": "https://picsum.photos/seed/ekart-double-door-refrigerator-frost-free/800/600",
+		"imageAlt": "Double Door Refrigerator  frost free",
+		"section": "recommended"
+	},
+	{
+		"name": "Air Conditioner 1.5 Ton Inverter",
+		"category": "Appliances",
+		"price": "₹38,990",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Appliances bestseller",
+		"image": "https://picsum.photos/seed/ekart-air-conditioner-1-5-ton-inverter/800/600",
+		"imageAlt": "Air Conditioner 1.5 Ton Inverter",
+		"section": "recommended"
+	},
+	{
+		"name": "Convection Microwave Oven",
+		"category": "Appliances",
+		"price": "₹10,990",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Appliances bestseller",
+		"image": "https://picsum.photos/seed/ekart-convection-microwave-oven/800/600",
+		"imageAlt": "Convection Microwave Oven",
+		"section": "recommended"
+	},
+	{
+		"name": "Robot Vacuum Cleaner",
+		"category": "Appliances",
+		"price": "₹19,990",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Appliances bestseller",
+		"image": "https://picsum.photos/seed/ekart-robot-vacuum-cleaner/800/600",
+		"imageAlt": "Robot Vacuum Cleaner",
+		"section": "recommended"
+	},
+	{
+		"name": "Electric Kettle 1.5L",
+		"category": "Appliances",
+		"price": "₹1,199",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Appliances bestseller",
+		"image": "https://picsum.photos/seed/ekart-electric-kettle-1-5l/800/600",
+		"imageAlt": "Electric Kettle 1.5L",
+		"section": "recommended"
+	},
+	{
+		"name": "Air Fryer 4L",
+		"category": "Appliances",
+		"price": "₹4,999",
+		"discount": "21% off",
+		"meta": "4.7 ★ | 2,022+ ratings | Appliances bestseller",
+		"image": "https://picsum.photos/seed/ekart-air-fryer-4l/800/600",
+		"imageAlt": "Air Fryer 4L",
+		"section": "recommended"
+	},
+	{
+		"name": "Water Purifier RO UV",
+		"category": "Appliances",
+		"price": "₹9,999",
+		"discount": "28% off",
+		"meta": "4.8 ★ | 2,159+ ratings | Appliances bestseller",
+		"image": "https://picsum.photos/seed/ekart-water-purifier-ro-uv/800/600",
+		"imageAlt": "Water Purifier RO UV",
+		"section": "recommended"
+	},
+	{
+		"name": "Induction Cooktop 2000W",
+		"category": "Appliances",
+		"price": "₹2,299",
+		"discount": "35% off",
+		"meta": "4.1 ★ | 2,296+ ratings | Appliances bestseller",
+		"image": "https://picsum.photos/seed/ekart-induction-cooktop-2000w/800/600",
+		"imageAlt": "Induction Cooktop 2000W",
+		"section": "recommended"
+	},
+	{
+		"name": "Tower Fan with Remote",
+		"category": "Appliances",
+		"price": "₹5,999",
+		"discount": "42% off",
+		"meta": "4.2 ★ | 2,433+ ratings | Appliances bestseller",
+		"image": "https://picsum.photos/seed/ekart-tower-fan-with-remote/800/600",
+		"imageAlt": "Tower Fan with Remote",
+		"section": "recommended"
+	},
+	{
+		"name": "Vitamin C Face Serum",
+		"category": "Beauty",
+		"price": "₹499",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Beauty bestseller",
+		"image": "https://picsum.photos/seed/ekart-vitamin-c-face-serum/800/600",
+		"imageAlt": "Vitamin C Face Serum",
+		"section": "recommended"
+	},
+	{
+		"name": "SPF 50 Sunscreen Lotion",
+		"category": "Beauty",
+		"price": "₹349",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Beauty bestseller",
+		"image": "https://picsum.photos/seed/ekart-spf-50-sunscreen-lotion/800/600",
+		"imageAlt": "SPF 50 Sunscreen Lotion",
+		"section": "recommended"
+	},
+	{
+		"name": "Moisturizing Face Cream",
+		"category": "Beauty",
+		"price": "₹299",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Beauty bestseller",
+		"image": "https://picsum.photos/seed/ekart-moisturizing-face-cream/800/600",
+		"imageAlt": "Moisturizing Face Cream",
+		"section": "recommended"
+	},
+	{
+		"name": "Shampoo and Conditioner Set",
+		"category": "Beauty",
+		"price": "₹599",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Beauty bestseller",
+		"image": "https://picsum.photos/seed/ekart-shampoo-and-conditioner-set/800/600",
+		"imageAlt": "Shampoo and Conditioner Set",
+		"section": "recommended"
+	},
+	{
+		"name": "Matte Lipstick Set",
+		"category": "Beauty",
+		"price": "₹799",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Beauty bestseller",
+		"image": "https://picsum.photos/seed/ekart-matte-lipstick-set/800/600",
+		"imageAlt": "Matte Lipstick Set",
+		"section": "recommended"
+	},
+	{
+		"name": "Makeup Brush Kit",
+		"category": "Beauty",
+		"price": "₹649",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Beauty bestseller",
+		"image": "https://picsum.photos/seed/ekart-makeup-brush-kit/800/600",
+		"imageAlt": "Makeup Brush Kit",
+		"section": "recommended"
+	},
+	{
+		"name": "Hair Dryer 1800W",
+		"category": "Beauty",
+		"price": "₹1,499",
+		"discount": "21% off",
+		"meta": "4.7 ★ | 2,022+ ratings | Beauty bestseller",
+		"image": "https://picsum.photos/seed/ekart-hair-dryer-1800w/800/600",
+		"imageAlt": "Hair Dryer 1800W",
+		"section": "recommended"
+	},
+	{
+		"name": "Beard Grooming Trimmer",
+		"category": "Beauty",
+		"price": "₹1,299",
+		"discount": "28% off",
+		"meta": "4.8 ★ | 2,159+ ratings | Beauty bestseller",
+		"image": "https://picsum.photos/seed/ekart-beard-grooming-trimmer/800/600",
+		"imageAlt": "Beard Grooming Trimmer",
+		"section": "recommended"
+	},
+	{
+		"name": "Remote Control Racing Car",
+		"category": "Toys",
+		"price": "₹1,299",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Toys bestseller",
+		"image": "https://picsum.photos/seed/ekart-remote-control-racing-car/800/600",
+		"imageAlt": "Remote Control Racing Car",
+		"section": "recommended"
+	},
+	{
+		"name": "Building Blocks 500 Piece Set",
+		"category": "Toys",
+		"price": "₹999",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Toys bestseller",
+		"image": "https://picsum.photos/seed/ekart-building-blocks-500-piece-set/800/600",
+		"imageAlt": "Building Blocks 500 Piece Set",
+		"section": "recommended"
+	},
+	{
+		"name": "Kids Science Experiment Kit",
+		"category": "Toys",
+		"price": "₹799",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Toys bestseller",
+		"image": "https://picsum.photos/seed/ekart-kids-science-experiment-kit/800/600",
+		"imageAlt": "Kids Science Experiment Kit",
+		"section": "recommended"
+	},
+	{
+		"name": "Plush Teddy Bear 30cm",
+		"category": "Toys",
+		"price": "₹599",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Toys bestseller",
+		"image": "https://picsum.photos/seed/ekart-plush-teddy-bear-30cm/800/600",
+		"imageAlt": "Plush Teddy Bear 30cm",
+		"section": "recommended"
+	},
+	{
+		"name": "Wooden Jigsaw Puzzle",
+		"category": "Toys",
+		"price": "₹399",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Toys bestseller",
+		"image": "https://picsum.photos/seed/ekart-wooden-jigsaw-puzzle/800/600",
+		"imageAlt": "Wooden Jigsaw Puzzle",
+		"section": "recommended"
+	},
+	{
+		"name": "Baby Musical Activity Toy",
+		"category": "Toys",
+		"price": "₹899",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Toys bestseller",
+		"image": "https://picsum.photos/seed/ekart-baby-musical-activity-toy/800/600",
+		"imageAlt": "Baby Musical Activity Toy",
+		"section": "recommended"
+	},
+	{
+		"name": "Doll House Playset",
+		"category": "Toys",
+		"price": "₹1,799",
+		"discount": "21% off",
+		"meta": "4.7 ★ | 2,022+ ratings | Toys bestseller",
+		"image": "https://picsum.photos/seed/ekart-doll-house-playset/800/600",
+		"imageAlt": "Doll House Playset",
+		"section": "recommended"
+	},
+	{
+		"name": "Cricket Bat for Kids",
+		"category": "Toys",
+		"price": "₹699",
+		"discount": "28% off",
+		"meta": "4.8 ★ | 2,159+ ratings | Toys bestseller",
+		"image": "https://picsum.photos/seed/ekart-cricket-bat-for-kids/800/600",
+		"imageAlt": "Cricket Bat for Kids",
+		"section": "recommended"
+	},
+	{
+		"name": "The Alchemist Paperback",
+		"category": "Books",
+		"price": "₹299",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Books bestseller",
+		"image": "https://picsum.photos/seed/ekart-the-alchemist-paperback/800/600",
+		"imageAlt": "The Alchemist Paperback",
+		"section": "recommended"
+	},
+	{
+		"name": "Atomic Habits Paperback",
+		"category": "Books",
+		"price": "₹399",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Books bestseller",
+		"image": "https://picsum.photos/seed/ekart-atomic-habits-paperback/800/600",
+		"imageAlt": "Atomic Habits Paperback",
+		"section": "recommended"
+	},
+	{
+		"name": "Rich Dad Poor Dad",
+		"category": "Books",
+		"price": "₹349",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Books bestseller",
+		"image": "https://picsum.photos/seed/ekart-rich-dad-poor-dad/800/600",
+		"imageAlt": "Rich Dad Poor Dad",
+		"section": "recommended"
+	},
+	{
+		"name": "World Atlas for Students",
+		"category": "Books",
+		"price": "₹599",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Books bestseller",
+		"image": "https://picsum.photos/seed/ekart-world-atlas-for-students/800/600",
+		"imageAlt": "World Atlas for Students",
+		"section": "recommended"
+	},
+	{
+		"name": "Beginner Python Programming Guide",
+		"category": "Books",
+		"price": "₹499",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Books bestseller",
+		"image": "https://picsum.photos/seed/ekart-beginner-python-programming-guide/800/600",
+		"imageAlt": "Beginner Python Programming Guide",
+		"section": "recommended"
+	},
+	{
+		"name": "Indian Cooking Recipe Book",
+		"category": "Books",
+		"price": "₹449",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Books bestseller",
+		"image": "https://picsum.photos/seed/ekart-indian-cooking-recipe-book/800/600",
+		"imageAlt": "Indian Cooking Recipe Book",
+		"section": "recommended"
+	},
+	{
+		"name": "Mystery Thriller Novel",
+		"category": "Books",
+		"price": "₹279",
+		"discount": "21% off",
+		"meta": "4.7 ★ | 2,022+ ratings | Books bestseller",
+		"image": "https://picsum.photos/seed/ekart-mystery-thriller-novel/800/600",
+		"imageAlt": "Mystery Thriller Novel",
+		"section": "recommended"
+	},
+	{
+		"name": "Children Bedtime Stories Collection",
+		"category": "Books",
+		"price": "₹399",
+		"discount": "28% off",
+		"meta": "4.8 ★ | 2,159+ ratings | Books bestseller",
+		"image": "https://picsum.photos/seed/ekart-children-bedtime-stories-collection/800/600",
+		"imageAlt": "Children Bedtime Stories Collection",
+		"section": "recommended"
+	},
+	{
+		"name": "Yoga Mat Anti Slip",
+		"category": "Sports",
+		"price": "₹799",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Sports bestseller",
+		"image": "https://picsum.photos/seed/ekart-yoga-mat-anti-slip/800/600",
+		"imageAlt": "Yoga Mat Anti Slip",
+		"section": "recommended"
+	},
+	{
+		"name": "Adjustable Dumbbell Set",
+		"category": "Sports",
+		"price": "₹4,999",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Sports bestseller",
+		"image": "https://picsum.photos/seed/ekart-adjustable-dumbbell-set/800/600",
+		"imageAlt": "Adjustable Dumbbell Set",
+		"section": "recommended"
+	},
+	{
+		"name": "Football Size 5",
+		"category": "Sports",
+		"price": "₹899",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Sports bestseller",
+		"image": "https://picsum.photos/seed/ekart-football-size-5/800/600",
+		"imageAlt": "Football Size 5",
+		"section": "recommended"
+	},
+	{
+		"name": "Badminton Racquet Set",
+		"category": "Sports",
+		"price": "₹1,499",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Sports bestseller",
+		"image": "https://picsum.photos/seed/ekart-badminton-racquet-set/800/600",
+		"imageAlt": "Badminton Racquet Set",
+		"section": "recommended"
+	},
+	{
+		"name": "Stainless Steel Water Bottle",
+		"category": "Sports",
+		"price": "₹499",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Sports bestseller",
+		"image": "https://picsum.photos/seed/ekart-stainless-steel-water-bottle/800/600",
+		"imageAlt": "Stainless Steel Water Bottle",
+		"section": "recommended"
+	},
+	{
+		"name": "Cycling Helmet Lightweight",
+		"category": "Sports",
+		"price": "₹1,299",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Sports bestseller",
+		"image": "https://picsum.photos/seed/ekart-cycling-helmet-lightweight/800/600",
+		"imageAlt": "Cycling Helmet Lightweight",
+		"section": "recommended"
+	},
+	{
+		"name": "Resistance Bands Workout Set",
+		"category": "Sports",
+		"price": "₹599",
+		"discount": "21% off",
+		"meta": "4.7 ★ | 2,022+ ratings | Sports bestseller",
+		"image": "https://picsum.photos/seed/ekart-resistance-bands-workout-set/800/600",
+		"imageAlt": "Resistance Bands Workout Set",
+		"section": "recommended"
+	},
+	{
+		"name": "Tennis Racket Graphite",
+		"category": "Sports",
+		"price": "₹2,999",
+		"discount": "28% off",
+		"meta": "4.8 ★ | 2,159+ ratings | Sports bestseller",
+		"image": "https://picsum.photos/seed/ekart-tennis-racket-graphite/800/600",
+		"imageAlt": "Tennis Racket Graphite",
+		"section": "recommended"
+	},
+	{
+		"name": "Hiking Trekking Shoes",
+		"category": "Sports",
+		"price": "₹2,499",
+		"discount": "35% off",
+		"meta": "4.1 ★ | 2,296+ ratings | Sports bestseller",
+		"image": "https://picsum.photos/seed/ekart-hiking-trekking-shoes/800/600",
+		"imageAlt": "Hiking Trekking Shoes",
+		"section": "recommended"
+	},
+	{
+		"name": "Skipping Rope Speed Training",
+		"category": "Sports",
+		"price": "₹299",
+		"discount": "42% off",
+		"meta": "4.2 ★ | 2,433+ ratings | Sports bestseller",
+		"image": "https://picsum.photos/seed/ekart-skipping-rope-speed-training/800/600",
+		"imageAlt": "Skipping Rope Speed Training",
+		"section": "recommended"
+	},
+	{
+		"name": "Organic Basmati Rice 5kg",
+		"category": "Grocery",
+		"price": "₹699",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Grocery bestseller",
+		"image": "https://picsum.photos/seed/ekart-organic-basmati-rice-5kg/800/600",
+		"imageAlt": "Organic Basmati Rice 5kg",
+		"section": "recommended"
+	},
+	{
+		"name": "Extra Virgin Olive Oil 1L",
+		"category": "Grocery",
+		"price": "₹899",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Grocery bestseller",
+		"image": "https://picsum.photos/seed/ekart-extra-virgin-olive-oil-1l/800/600",
+		"imageAlt": "Extra Virgin Olive Oil 1L",
+		"section": "recommended"
+	},
+	{
+		"name": "Arabica Ground Coffee 500g",
+		"category": "Grocery",
+		"price": "₹549",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Grocery bestseller",
+		"image": "https://picsum.photos/seed/ekart-arabica-ground-coffee-500g/800/600",
+		"imageAlt": "Arabica Ground Coffee 500g",
+		"section": "recommended"
+	},
+	{
+		"name": "Almonds Premium 500g",
+		"category": "Grocery",
+		"price": "₹499",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Grocery bestseller",
+		"image": "https://picsum.photos/seed/ekart-almonds-premium-500g/800/600",
+		"imageAlt": "Almonds Premium 500g",
+		"section": "recommended"
+	},
+	{
+		"name": "Green Tea Bags 100 Count",
+		"category": "Grocery",
+		"price": "₹349",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Grocery bestseller",
+		"image": "https://picsum.photos/seed/ekart-green-tea-bags-100-count/800/600",
+		"imageAlt": "Green Tea Bags 100 Count",
+		"section": "recommended"
+	},
+	{
+		"name": "Natural Honey 1kg",
+		"category": "Grocery",
+		"price": "₹399",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Grocery bestseller",
+		"image": "https://picsum.photos/seed/ekart-natural-honey-1kg/800/600",
+		"imageAlt": "Natural Honey 1kg",
+		"section": "recommended"
+	},
+	{
+		"name": "Whole Wheat Pasta 1kg",
+		"category": "Grocery",
+		"price": "₹249",
+		"discount": "21% off",
+		"meta": "4.7 ★ | 2,022+ ratings | Grocery bestseller",
+		"image": "https://picsum.photos/seed/ekart-whole-wheat-pasta-1kg/800/600",
+		"imageAlt": "Whole Wheat Pasta 1kg",
+		"section": "recommended"
+	},
+	{
+		"name": "Dark Chocolate Assorted Pack",
+		"category": "Grocery",
+		"price": "₹499",
+		"discount": "28% off",
+		"meta": "4.8 ★ | 2,159+ ratings | Grocery bestseller",
+		"image": "https://picsum.photos/seed/ekart-dark-chocolate-assorted-pack/800/600",
+		"imageAlt": "Dark Chocolate Assorted Pack",
+		"section": "recommended"
+	},
+	{
+		"name": "Hard Shell Cabin Luggage 55cm",
+		"category": "Travel",
+		"price": "₹3,999",
+		"discount": "15% off",
+		"meta": "4.1 ★ | 1,200+ ratings | Travel bestseller",
+		"image": "https://picsum.photos/seed/ekart-hard-shell-cabin-luggage-55cm/800/600",
+		"imageAlt": "Hard Shell Cabin Luggage 55cm",
+		"section": "recommended"
+	},
+	{
+		"name": "Travel Neck Pillow Memory Foam",
+		"category": "Travel",
+		"price": "₹499",
+		"discount": "22% off",
+		"meta": "4.2 ★ | 1,337+ ratings | Travel bestseller",
+		"image": "https://picsum.photos/seed/ekart-travel-neck-pillow-memory-foam/800/600",
+		"imageAlt": "Travel Neck Pillow Memory Foam",
+		"section": "recommended"
+	},
+	{
+		"name": "Packing Cubes Organizer Set",
+		"category": "Travel",
+		"price": "₹699",
+		"discount": "29% off",
+		"meta": "4.3 ★ | 1,474+ ratings | Travel bestseller",
+		"image": "https://picsum.photos/seed/ekart-packing-cubes-organizer-set/800/600",
+		"imageAlt": "Packing Cubes Organizer Set",
+		"section": "recommended"
+	},
+	{
+		"name": "Compact Umbrella Windproof",
+		"category": "Travel",
+		"price": "₹599",
+		"discount": "36% off",
+		"meta": "4.4 ★ | 1,611+ ratings | Travel bestseller",
+		"image": "https://picsum.photos/seed/ekart-compact-umbrella-windproof/800/600",
+		"imageAlt": "Compact Umbrella Windproof",
+		"section": "recommended"
+	},
+	{
+		"name": "Stainless Steel Travel Mug",
+		"category": "Travel",
+		"price": "₹799",
+		"discount": "43% off",
+		"meta": "4.5 ★ | 1,748+ ratings | Travel bestseller",
+		"image": "https://picsum.photos/seed/ekart-stainless-steel-travel-mug/800/600",
+		"imageAlt": "Stainless Steel Travel Mug",
+		"section": "recommended"
+	},
+	{
+		"name": "Waterproof Dry Bag 20L",
+		"category": "Travel",
+		"price": "₹999",
+		"discount": "50% off",
+		"meta": "4.6 ★ | 1,885+ ratings | Travel bestseller",
+		"image": "https://picsum.photos/seed/ekart-waterproof-dry-bag-20l/800/600",
+		"imageAlt": "Waterproof Dry Bag 20L",
+		"section": "recommended"
+	}
 ]
